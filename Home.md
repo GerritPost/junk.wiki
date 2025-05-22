@@ -8,17 +8,17 @@
 > [!IMPORTANT]  
 > The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€. You have been warned!
 
+<a name="CAUTIONCONTACTORSWELDED"></a>
 > [!CAUTION]  
 > When shutting down a working i3 battery system, no load can be present on the HV system. First shut down inverter before shutting off the battery, OR use the PAUSE button in the Webserver to ensure that 0A of current before shutting down the battery. The i3 has extremely sensitive welding detection. If there is over a few A of current during opening of contactors, it will set the "Contactors Welded" state and lock the battery permanently
 
 The EoS tester can be rented from some places, a great i3 expert is available in CZ, https://www.i3upgrade.cz/
 Another alternative when dealing with a locked battery, is to open up the battery and bypass the contactors. Nobody has reported if this works yet (feel free to edit this wiki!), worst case you could also replace the i3 BMS with an [RJXZS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-RJXZS-BMS)
 
-An indicator if the battery is not in lock state is the range indicator of the crashed car. if it displays battery range/percentage, the battery is *probably* not in lock state even if a few airbags have gone off. 
+An indicator if the battery is not in lock state is the range indicator of the crashed car. If it displays battery range/percentage, the battery is *probably* not in lock state even if a few airbags have gone off. 
 
-[<img src="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" width="300">](https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e)
 ###### Crashed BMW i3 battery being reset with an EoS tester
-
+[<img src="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" width="300">](https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e)
 
 
 ## Connection diagram
@@ -45,7 +45,8 @@ ferrules for this stranded wires to not damage them.
 This can be done by cutting off the old connector and use a ferrule and crimp them. These tools are not so common for consumers. 
 An alternative for this is modifying the connector and use the current connector as ferrule so you don't have to buy or rent tools to achieve a non-stranded wire for the thermal block with size 35mm²
 
-<details Modify high voltage cable>
+Check out the details  ⬇
+<details>
 
 [<img src="https://github.com/user-attachments/assets/6bb38ac4-f915-4f51-bd37-9041cbbdd993" width="200">](https://github.com/user-attachments/assets/6bb38ac4-f915-4f51-bd37-9041cbbdd993)
 [<img src="https://github.com/user-attachments/assets/e96e9231-138e-442d-a2c7-7c5d831a6891" width="200">](https://github.com/user-attachments/assets/e96e9231-138e-442d-a2c7-7c5d831a6891)
@@ -55,22 +56,25 @@ An alternative for this is modifying the connector and use the current connector
 [<img src="https://github.com/user-attachments/assets/bd6218e7-b816-48a3-8ba8-f2322fc27cee" width="200">](https://github.com/user-attachments/assets/bd6218e7-b816-48a3-8ba8-f2322fc27cee)
 [<img src="https://github.com/user-attachments/assets/12e7941b-ccbc-4dc0-8ee6-30355c0500b5" width="200">](https://github.com/user-attachments/assets/12e7941b-ccbc-4dc0-8ee6-30355c0500b5)
 [<img src="https://github.com/user-attachments/assets/f704a520-e5e2-460f-90a0-b67b572802db" width="200">](https://github.com/user-attachments/assets/f704a520-e5e2-460f-90a0-b67b572802db)
-[<img src="https://github.com/user-attachments/assets/f553e41a-94f6-45b9-a009-3dd03d2d7eb9" width="200">](https://github.com/user-attachments/assets/f553e41a-94f6-45b9-a009-3dd03d2d7eb9)
+[<img src="https://github.com/user-attachments/assets/f553e41a-94f6-45b9-a009-3dd03d2d7eb9" width="200" height="267">](https://github.com/user-attachments/assets/f553e41a-94f6-45b9-a009-3dd03d2d7eb9)
 </details>
 
 
 ### Low voltage connector (A191*1B)
 
 The LV connector is located on the back of the battery pack, next to the A/C cooling port. A/C connector is not required for operation.
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/90265223-54e6-487e-94c3-c848789b5771)
+
+[<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/90265223-54e6-487e-94c3-c848789b5771" width="300">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/90265223-54e6-487e-94c3-c848789b5771)
+
 
 It has the following pinout:
 
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/41648295-7018-4fe5-9174-8906b3aee616)
+[<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/41648295-7018-4fe5-9174-8906b3aee616" width="500">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/41648295-7018-4fe5-9174-8906b3aee616)
+
 
 Connect the wiring as follow:
 * Pin 1 30C - Connect to to 12V, 10A fuse optional
-* Pin 9 15WUP-Signal (Green/GreenRed) - Connect to to 12V, 5A fuse optional. Control this pin with a Pololu Power Switch (or similar) controlled by PIN 25 in the LilyGo.
+* Pin 9 15WUP-Signal (Green/GreenRed) - Connect to to 12V, 5A fuse optional. Control this pin with ASR-10DD relay or a Pololu Power Switch controlled by PIN 25 in the LilyGo.
 * Pin 7 (Red) - Connect to to 12V, 5A fuse optional
 * Pin 2 Ground (BrownBlack) - Connect to Ground
 * Pin 4 CAN-H (WhiteYellow) - Connect to LilyGo CAN-H - twist with CAN-L cable and put a 120Ω resistor across to CAN-L. 
@@ -85,6 +89,9 @@ The wakeup signal needs to be actuated by the Battery-Emulator, and as soon as m
 
 Since the LilyGo board has 3.3V logic on the GPIO pins, we need to use a solid state relay in order to boost the 3.3V -> 12V. Example connection using 1x ASR-10DD solid state relay:
 
+> [!CAUTION]  
+> To avoid [welded contacts](#CAUTIONCONTACTORSWELDED) ensure you have a 12V backup system to avoid unwanted contact closings in case of a blackout 
+
 ![WUP](https://github.com/user-attachments/assets/454434ec-770f-4733-af2b-d6012c8ecfb5)
 
 #### Example wiring diagram
@@ -95,15 +102,31 @@ Below an example wiring diagram
 ## Parts list
 
 * BMW i3 battery (60Ah, 94Ah or 120Ah)
-* BMW HV cable 61129346573 or 61126809274
-* BMW HVIL bridge 12527630408
-* BMW Connector 61139165781 (also known as 9165781). Note: equivalent part from Kostal is # 9411204. 
-* 8x BMW Bushing contact MQS with cable 61130030859 (they are all the same color though, recommend to mark them)
-* HV Capacitor. Both 470µF and 960µF works. Should be able to handle more than 500V.
+* BMW HV cable 
+    * 61129346573
+    * 61126809274
+    * 761978102
+* BMW HVIL bridge 
+    * 12527630408
+* BMW Connector 
+    * 61139165781 (also known as 9165781). 
+    * Note: equivalent part from Kostal is # 9411204. 
+    * [Link to Alibaba, You can order a sample instead of multiple connectors](https://www.alibaba.com/product-detail/12-Pin-9165781-01-76616-9_1601400196256.html)
+        * this comes including MQS bushing contacts, no wires attached
+    * Search suggestion "12 Pin 9165781-01/76616-9" 
+* 8x BMW Bushing contact MQS with cable
+    * 61130030859 (they are all the same color though, recommend to mark them)
+    * 61130005197
+    * Or get a free wiring harness from your scrap dealer and reuse the cables
+* HV Capacitor 470µF or higher and more than 500V.
+    * Consider a condensator with a screw connection to avoid the need of soldering iron
 * 33Ω resistor, ¼ watt or similar is fine.
+* 12V power supply 
+    * with UPS to avoid [welded contacts](#CAUTIONCONTACTORSWELDED))
+    * e.g. Mean Well DRC-40A with a 12v 1.2ah battery
 
 ### Note on capacitor
-Capacitors are high voltage, so they need to be inside an IP enclosure to prevent anyone from touching or water getting onto it and shorting it out. Most either mount the capacitor next to the battery, or next to the inverter, at either end of the HV bus. The most popular solution is to install fuses and the capacitor right at the start where HV comes out of the battery, sort of an add-on box that gets mounted on the original HV cable coming out of the battery. This is also a good place to step down the batteries thick DC cabling (35mm² in case of the i3), down to a more manageable 10mm². [To avoid crimping tools for 35mm² you could consider this solution](#HVCableMod)
+Capacitors are high voltage, so they need to be inside an IP enclosure to prevent anyone from touching or water getting onto it and shorting it out. Most either mount the capacitor next to the battery, or next to the inverter, at either end of the HV bus. The most popular solution is to install fuses and the capacitor right at the start where HV comes out of the battery, sort of an add-on box that gets mounted on the original HV cable coming out of the battery. This is also a good place to step down the batteries thick DC cabling (35mm² in case of the i3), down to a more manageable 10mm². [To avoid the need for 35mm² crimping tools you could consider this solution](#HVCableMod)
 
 Example of capacitor integrated at point where wire gauge is reduced, inside exclosure:
 
