@@ -26,7 +26,7 @@ An indicator if the battery is not in lock state is the range indicator of the c
 ### High voltage connector
 The HV connector needs to be plugged in for the battery to be able to turn on (Interlock detection)
 
-[<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb" width="300">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb)
+[<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb" width="300">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb&target=_blank)
 
 [<img src="https://github.com/user-attachments/assets/e0071119-c533-4d3e-9a8e-3c2de461a67f" width="300">](https://github.com/user-attachments/assets/e0071119-c533-4d3e-9a8e-3c2de461a67f)
 
