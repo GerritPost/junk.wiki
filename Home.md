@@ -18,7 +18,7 @@ Another alternative when dealing with a locked battery, is to open up the batter
 An indicator if the battery is not in lock state is the range indicator of the crashed car. If it displays battery range/percentage, the battery is *probably* not in lock state even if a few airbags have gone off. 
 
 ###### Crashed BMW i3 battery being reset with an EoS tester
-[<img src="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" width="300">](https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e)
+[<img src="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" width="300">]({:target="_blank"}https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e )
 
 
 ## Connection diagram
