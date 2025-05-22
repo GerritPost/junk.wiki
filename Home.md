@@ -18,7 +18,7 @@ Another alternative when dealing with a locked battery, is to open up the batter
 An indicator if the battery is not in lock state is the range indicator of the crashed car. If it displays battery range/percentage, the battery is *probably* not in lock state even if a few airbags have gone off. 
 
 ###### Crashed BMW i3 battery being reset with an EoS tester
-<a href="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" target="_blank"><img src="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" width="300">
+[<img src="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" width="300">](https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e)
 
 
 ## Connection diagram
@@ -26,7 +26,7 @@ An indicator if the battery is not in lock state is the range indicator of the c
 ### High voltage connector
 The HV connector needs to be plugged in for the battery to be able to turn on (Interlock detection)
 
-[<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb" width="300">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb&target=_blank)
+[<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb" width="300">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb)
 
 [<img src="https://github.com/user-attachments/assets/e0071119-c533-4d3e-9a8e-3c2de461a67f" width="300">](https://github.com/user-attachments/assets/e0071119-c533-4d3e-9a8e-3c2de461a67f)
 
